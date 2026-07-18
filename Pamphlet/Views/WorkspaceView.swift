@@ -107,7 +107,7 @@ private struct WorkspaceSplitView: NSViewRepresentable {
         }
 
         func splitView(_ splitView: NSSplitView, constrainMaxCoordinate proposedMaximumPosition: CGFloat, ofSubviewAt dividerIndex: Int) -> CGFloat {
-            min(460, splitView.bounds.width - 320)
+            splitView.bounds.width - 320
         }
 
         func splitView(_ splitView: NSSplitView, shouldAdjustSizeOfSubview view: NSView) -> Bool {

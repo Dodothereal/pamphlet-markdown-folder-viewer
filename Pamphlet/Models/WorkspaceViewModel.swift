@@ -122,7 +122,7 @@ final class WorkspaceViewModel: ObservableObject {
     }
 
     func resizeSidebar(to width: Double) {
-        sidebarWidth = min(460, max(180, width))
+        sidebarWidth = max(180, width)
     }
 
     func toggleDirectory(_ node: FileNode) {
